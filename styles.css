@@ -1,0 +1,61 @@
+
+/* changing elements (default) */
+h1 {
+    color:red;
+}
+
+/* changing classes */
+.blue_text {
+    color:blue;
+}
+
+/* changing only a class of a certain element */
+li.orange_text {
+    color:orange;
+}
+
+/* changing an element INSIDE another element */
+li em {
+    color:blueviolet;
+}
+
+/* changing an element AFTER another element*/
+h3 + p {
+    color:brown;
+}
+
+/* changing elements based on state */
+a:link {
+    color:blue;
+}  
+
+a:hover {
+    color:aqua;
+}
+
+a:visited {
+    color:darkslateblue;
+}
+
+* {
+    margin:0;
+    padding:0;
+    border:0;
+}
+
+.section1 {
+    background-color: blue;
+    background-image: url(dinosaur2.png);
+    border-radius:10px;
+    color:aliceblue;
+    width:200px;
+    height:150px;
+    padding:100px;
+    margin:67px;
+    border:10px blue;
+}
+
+.section2 {
+    background-color:lawngreen;
+    border:5px dotted black;
+}
